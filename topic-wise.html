@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Topic-Wise Questions — APU Entrance</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="brand" href="index.html">APU Entrance</a>
+  <a href="index.html">Home</a>
+  <a href="topic-wise.html" class="active">Topic-Wise</a>
+  <a href="year-wise/2023.html">2023</a>
+  <a href="year-wise/2024.html">2024</a>
+  <a href="year-wise/2025.html">2025</a>
+  <a href="year-wise/2026.html">2026</a>
+</nav>
+<div class="hero">
+  <h1>Topic-Wise Question Pool</h1>
+  <p>All questions from 2023–2026 organized by topic &bull; Click any question to reveal the answer</p>
+</div>
+<div class="container">
+  <input class="search-bar" id="srch" type="text" placeholder="Search questions..." oninput="filterQ()">
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterTopic('all',this)">All Topics</button>
+    <button class="filter-btn" onclick="filterTopic('rc',this)">Reading Comprehension</button>
+    <button class="filter-btn" onclick="filterTopic('qr',this)">Quantitative Reasoning</button>
+    <button class="filter-btn" onclick="filterTopic('di',this)">Data Interpretation</button>
+    <button class="filter-btn" onclick="filterTopic('lr',this)">Logical Reasoning</button>
+    <button class="filter-btn" onclick="filterTopic('gr',this)">Grammar &amp; Language</button>
+    <button class="filter-btn" onclick="filterTopic('hu',this)">Humanities</button>
+    <button class="filter-btn" onclick="filterTopic('ss',this)">Social Science</button>
+    <button class="filter-btn" onclick="filterTopic('sc',this)">Science Domain</button>
+  </div>
+  <p style="color:var(--muted);margin-bottom:1rem;" id="qcount"></p>
+  <div class="no-match" id="nomatch">No matching questions found.</div>
+
+  <!-- READING COMPREHENSION -->
+  <h2 class="section-title" id="rc">Reading Comprehension</h2>
+
+  <div class="context-box">2023 · Passage 1: Ocean Garbage Patches (Marcus Eriksen)</div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">RC</span> What is the author's main purpose in the passage?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>To argue that all ocean research should be better funded</li><li>To explain how currents and tides work</li><li class="correct">To show that waste has accumulated in the seas in highly dangerous quantities</li><li>To describe the life of Marcus Eriksen</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">RC</span> Why does the author compare the oceans to Mars?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>To show that ocean travel is as difficult as space travel</li><li>To argue that we should explore space instead of oceans</li><li class="correct">To highlight how little is known about those areas</li><li>To compare the temperatures of oceans and Mars</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">RC</span> Why does the author mention "a bit of flotsam"?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>To show that the debris is harmless</li><li>To argue that cleanup is easy</li><li class="correct">To show the interconnectedness but randomness of ocean currents</li><li>To illustrate how ships navigate</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">RC</span> What does "big animal without a leash" suggest about ocean currents?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>They are small and easily controlled</li><li>They are predictable and calm</li><li class="correct">They are large and dangerously out of control</li><li>They are beneficial to marine life</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">RC · Vocab</span> The word "amassing" most nearly means the opposite of:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>accumulating</li><li class="correct">dispersing or breaking up</li><li>gathering</li><li>compiling</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">RC · Vocab</span> "Debris" most nearly means:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">The remains of something broken down or destroyed</li><li>Floating material that is harmless</li><li>Ocean organisms</li><li>Navigation equipment</li></ul>
+    </div>
+  </div>
+
+  <div class="context-box">2023 · Passage 2: Jaggery / Nolen Gur (Date Palm)</div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">RC</span> Which statement is true according to the passage?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">Jhola gur and patali gur are two forms of the same jaggery</li><li>Sugarcane jaggery is more popular than date palm jaggery in Bengal</li><li>Nolen gur is available throughout the year</li><li>The jaggery is made from coconut sap</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">RC</span> Which best describes the author's attitude toward jaggery?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Completely neutral and scientific</li><li class="correct">A bias towards a particular kind of jaggery</li><li>Critical of its health benefits</li><li>Indifferent to regional preferences</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">RC</span> What aspects of making nolen gur need special attention?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>The type of pot used for boiling</li><li>The age of the date palm trees</li><li>The colour of the final product</li><li class="correct">Collecting the sap at the right time and right temperature</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">RC · Vocab</span> "Tedious" most nearly means:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>exciting and challenging</li><li class="correct">boring and repetitive</li><li>difficult and painful</li><li>creative and fulfilling</li></ul>
+    </div>
+  </div>
+
+  <div class="context-box">2024 · Passage 1: Elephants raiding crops in Krishnagiri, Tamil Nadu</div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">RC</span> What does "larger than dinner plates" suggest about the elephant footprints?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">The size of a watermelon</li><li>The footprints are very small</li><li>The footprints are circular</li><li>The footprints are ornamental</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">RC</span> What is the purpose of paragraph 2 in the passage?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>To describe the life cycle of elephants</li><li class="correct">To describe the damage an elephant can do to crops and property</li><li>To explain the habitat of Asian elephants</li><li>To argue for more wildlife reserves</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">RC</span> Why does the farmer hope no elephant enters her field?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>She loves elephants and does not want them harmed</li><li>Elephants eat only ragi and she grows wheat</li><li class="correct">She is aware these are wild elephants and could be dangerous</li><li>Elephants are protected under Indian law</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">RC</span> Why are male elephants more likely to raid crops than females?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Female elephants are protected in reserves</li><li class="correct">Male elephants have a growth spurt and need to maintain body weight</li><li>Male elephants are more aggressive by nature</li><li>Female elephants prefer forest food</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">RC</span> What is the overall argument of the passage about human-elephant conflict?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Elephants should be relocated to zoos</li><li>Farmers must accept losses for conservation</li><li>Conflict is inevitable and cannot be managed</li><li class="correct">When addressing conflict, there are many interconnected factors to consider</li></ul>
+    </div>
+  </div>
+
+  <div class="context-box">2024 · Passage 2: Gondwana supercontinent and Vivekananda Rock</div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">RC</span> Which countries were joined at the Gondwana junction?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>India, China, Africa, Australia</li><li class="correct">India, Australia, Antarctica, South America, Africa</li><li>India, Madagascar, Europe, Antarctica</li><li>India, Sri Lanka, Bangladesh, Pakistan</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">RC</span> What does "desolate witness" refer to in the passage?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>An ancient tree at the tip of India</li><li class="correct">The rock now known as Vivekananda Rock Memorial</li><li>A lighthouse at the southern tip</li><li>An abandoned temple</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">RC</span> What is the main conclusion of the passage about Vivekananda Rock?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>It is a sacred Hindu pilgrimage site</li><li class="correct">It is situated at the Gondwana junction where ancient continents once met</li><li>It is the southernmost point of Asia</li><li>It was formed by recent volcanic activity</li></ul>
+    </div>
+  </div>
+
+  <div class="context-box">2026 · Passage 1: History of the Internet (Arpanet, 1969)</div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">RC</span> What was Arpanet primarily designed for?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Commercial email communication</li><li>Social networking</li><li class="correct">Military and academic communication between computers</li><li>Video streaming</li></ul>
+    </div>
+  </div>
+
+  <div class="context-box">2026 · Passage 2: Emperor Ashoka and Brahmi Script (James Prinsep)</div>
+  <div class="q-card topic-rc" data-topic="rc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">RC</span> Who decoded the Brahmi script on Ashoka's edicts?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Ashoka himself</li><li class="correct">James Prinsep, a British scholar</li><li>A team of Indian historians</li><li>Alexander Cunningham</li></ul>
+    </div>
+  </div>
+
+  <!-- QUANTITATIVE REASONING -->
+  <h2 class="section-title" id="qr">Quantitative Reasoning</h2>
+
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">QR</span> 70 out of 280 outlets were closed. What percentage of outlets were closed?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">25%</li><li>75%</li><li>50%</li><li>60%</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> 70 ÷ 280 = 0.25 = <strong>25%</strong></div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">QR</span> A car starts at 10 AM travelling at 40–60 km/h to cover 120 km. When does it arrive?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Before 12 noon</li><li class="correct">Between 12 noon and 1 PM</li><li>Between 1 PM and 2 PM</li><li>After 2 PM</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> At 40 km/h: 120÷40 = 3 hr → 1 PM. At 60 km/h: 120÷60 = 2 hr → 12 noon. So arrival is <strong>between 12 noon and 1 PM</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">QR</span> A rectangle has sides in ratio 1:2 and perimeter 84. What is the shorter side?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>7 units</li><li class="correct">14 units</li><li>28 units</li><li>21 units</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Let sides = x and 2x. Perimeter = 2(x + 2x) = 6x = 84, so x = 14. Shorter side = <strong>14 units</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">QR</span> A phone is sold at 35% profit. Cost price = Rs. 4000. What is the selling price?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Rs. 4350</li><li>Rs. 5000</li><li class="correct">Rs. 5400</li><li>Rs. 4800</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> SP = 4000 × 1.35 = <strong>Rs. 5400</strong></div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">QR</span> In a quiz: +3 for correct, −1 for wrong. A student answers 10 questions, gets 22 marks, and omits some. How many questions were omitted?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">0 omitted</li><li>1</li><li>2</li><li>3</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Let correct = c, wrong = w, omit = o. c+w+o=10, 3c−w=22. If c=8, w=2: 24−2=22 ✓, o=0. Answer: <strong>0 omitted</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">QR</span> Simple interest: principal Rs. 1200, time = rate (in years), interest = Rs. 432. What is the rate?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>4%</li><li>5%</li><li class="correct">6%</li><li>8%</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> SI = P×R×T/100. If T = R: 432 = 1200×R²/100 → R² = 36 → R = <strong>6%</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">QR</span> Two squares have areas 100 m² and 64 m². What is the ratio of their sides?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>10:8</li><li>25:16</li><li class="correct">5:4</li><li>100:64</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Sides = √100 = 10 and √64 = 8. Ratio = 10:8 = <strong>5:4</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">QR</span> Three angles of a triangle are in ratio 1:3:5. What is the greatest angle?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>20°</li><li>60°</li><li class="correct">100°</li><li>80°</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Sum = 180°. Parts = 1+3+5 = 9. Greatest = 5×(180/9) = 5×20 = <strong>100°</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">QR</span> A cyclist is 5 min late at speed v and 10 min early at speed v+10. Distance = 15 km. Find v.</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">15 km/h (original speed)</li><li>20 km/h</li><li>10 km/h</li><li>12 km/h</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Let correct time = t hours. At v km/h: t + 5/60 = 15/v. At (v+10): t − 10/60 = 15/(v+10). Subtracting gives 15/v − 15/(v+10) = 15/60 = 1/4. Solving: v = <strong>15 km/h</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">QR</span> Two people invest in ratio 2:3; total investment Rs. 2.7 cr; sold for Rs. 3.5 cr. What is the smaller investor's profit?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>40 lakhs</li><li class="correct">32 lakhs</li><li>48 lakhs</li><li>24 lakhs</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Profit = 3.5 − 2.7 = 0.8 cr = 80 lakhs. Smaller share = (2/5) × 80 = <strong>32 lakhs</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">QR</span> A shop uses 800g weight but claims 1 kg. What is the % profit from this fraud?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>20%</li><li>12.5%</li><li>10%</li><li class="correct">25%</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Sells 800g for 1kg price. Profit% = (1000−800)/800 × 100 = 200/800 × 100 = <strong>25%</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">QR</span> 3 machines complete a job in 60 minutes. How long for 5 machines (same rate)?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>20 min</li><li>45 min</li><li class="correct">36 min</li><li>24 min</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Work = 3×60 = 180 machine-minutes. 5 machines: 180/5 = <strong>36 minutes</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">QR</span> Auto fare: Rs. 30 for first 2 km, then Rs. 15 per km. What is fare for 9 km?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Rs. 120</li><li>Rs. 165</li><li>Rs. 100</li><li class="correct">Rs. 135</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Extra km = 9−2 = 7. Fare = 30 + 7×15 = 30 + 105 = <strong>Rs. 135</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">QR</span> A train at 90 km/h crosses a pole in 7 seconds. What is the length of the train?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>120 m</li><li class="correct">175 m</li><li>200 m</li><li>150 m</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Speed = 90 × (1000/3600) = 25 m/s. Length = 25×7 = <strong>175 m</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">QR</span> Ajay:Vijay ages ratio = 5:6; average age = 33. Find Ajay's age.</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">30 years</li><li>36 years</li><li>33 years</li><li>28 years</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Sum = 66. Ajay = (5/11)×66 = <strong>30 years</strong>; Vijay = 36.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2025</span> <span class="tag tag-topic">QR</span> Which set of fractions is in decreasing order: 4/9, 3/8, 2/7?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>2/7, 3/8, 4/9</li><li>3/8, 4/9, 2/7</li><li>2/7, 4/9, 3/8</li><li class="correct">4/9, 3/8, 2/7</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> 4/9≈0.444, 3/8=0.375, 2/7≈0.286. Decreasing: <strong>4/9 &gt; 3/8 &gt; 2/7</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2025</span> <span class="tag tag-topic">QR</span> A car travels at 70 km/h for 2.5 hours, then travels 45 more km. Total distance?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">220 km</li><li>175 km</li><li>215 km</li><li>190 km</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> 70×2.5 = 175 km + 45 km = <strong>220 km</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2025</span> <span class="tag tag-topic">QR</span> Simple interest at 8% per year for 2 years = Rs. 1600. What is the principal?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">Rs. 10,000</li><li>Rs. 8,000</li><li>Rs. 12,000</li><li>Rs. 5,000</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> P = SI×100/(R×T) = 1600×100/(8×2) = <strong>Rs. 10,000</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2025</span> <span class="tag tag-topic">QR</span> 240 km/h in m/s is approximately:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>240</li><li class="correct">67</li><li>24</li><li>100</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> 240 × 1000/3600 = 240/3.6 ≈ <strong>67 m/s</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">QR</span> 25 students, 15 boys. What % are girls?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>15%</li><li>60%</li><li class="correct">40%</li><li>50%</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Girls = 10. 10/25 × 100 = <strong>40%</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">QR</span> Which fraction is equivalent to 1/6?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>3/12</li><li>4/18</li><li>6/42</li><li class="correct">2/12</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> 2/12 = 1/6 ✓. Answer: <strong>2/12</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">QR</span> 9 pens and 3 pencils. Ratio of pencils to pens?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">1:3</li><li>3:1</li><li>3:9</li><li>9:3</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Pencils:Pens = 3:9 = <strong>1:3</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">QR</span> 3/4 kg of rice at Rs. 48/kg costs:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Rs. 48</li><li class="correct">Rs. 36</li><li>Rs. 24</li><li>Rs. 40</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> 0.75 × 48 = <strong>Rs. 36</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">QR</span> A student scores 12/20 in one test and 30/50 in another. How do the scores compare?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>First test score is higher</li><li>Second test score is higher</li><li class="correct">Both scored the same percentage (60%)</li><li>Cannot be compared</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> 12/20 = 60%; 30/50 = 60%. <strong>Both are equal (60%)</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">QR</span> 12 rupees = 18 baht. Toys cost 3 baht each. How many toys can you buy for Rs. 12?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>4</li><li class="correct">6</li><li>3</li><li>12</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Rs. 12 = 18 baht. 18 ÷ 3 = <strong>6 toys</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">QR</span> Mangoes: 9 kg for Rs. 360. Selling price Rs. 27/kg. Profit or loss per kg?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Rs. 13 profit</li><li class="correct">Rs. 13 loss</li><li>Rs. 7 loss</li><li>No profit or loss</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> CP per kg = 360/9 = Rs. 40. SP = Rs. 27. Loss = 40−27 = <strong>Rs. 13 per kg</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-qr" data-topic="qr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">QR</span> 4 plants measure 1, 2, 3, and 2 feet. What is the average height?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>1.5 feet</li><li class="correct">2 feet</li><li>2.5 feet</li><li>3 feet</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> (1+2+3+2)/4 = 8/4 = <strong>2 feet</strong>.</div>
+    </div>
+  </div>
+
+  <!-- LOGICAL REASONING -->
+  <h2 class="section-title" id="lr">Logical Reasoning</h2>
+
+  <div class="q-card topic-lr" data-topic="lr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">LR</span> All students in the hostel are first-year students. All students living outside have pet dogs. Suresh lives outside. What can be concluded?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>All first-year students live in the hostel</li><li class="correct">All second-year students (outside hostel) have pet dogs</li><li>Suresh is a first-year student</li><li>No students have pet dogs</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-lr" data-topic="lr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">LR</span> In a secret language, "good morning" = "da ta" and "good evening" = "da ja". What word means "evening"?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>da</li><li class="correct">ja</li><li>ta</li><li>Cannot be determined</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> "da" = good (common to both). "ta" = morning, "ja" = evening. Answer: <strong>ja</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-lr" data-topic="lr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">LR</span> 80% speak Kannada, 50% speak Hindi, and 80% of Hindi speakers speak English. What is definitely true?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">Some residents can speak all three languages</li><li>All residents speak Kannada</li><li>No one speaks only Hindi</li><li>50% speak all three</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-lr" data-topic="lr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">LR</span> Textbooks are on wooden shelves; bestsellers are on metal shelves. What can be concluded?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>All wooden shelf books are textbooks</li><li>Some textbooks are bestsellers</li><li class="correct">No bestseller is a textbook (they are on different shelves)</li><li>Metal shelves are better</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-lr" data-topic="lr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">LR</span> Rajesh says: "At least one of us always lies." This statement is true. What follows?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">Rajesh always tells the truth</li><li>Both always lie</li><li>Both always tell the truth</li><li>Rajesh always lies</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> If Rajesh lied, the statement "at least one lies" would be false, meaning both tell the truth — contradiction. So Rajesh tells the truth. <strong>Rajesh always tells the truth.</strong></div>
+    </div>
+  </div>
+  <div class="q-card topic-lr" data-topic="lr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2024</span> <span class="tag tag-topic">LR</span> Ayesha says "No one is better than me at both maths and sports." What is the negation of this?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">There is someone who is better than Ayesha at both maths and sports</li><li>Everyone is better than Ayesha at both</li><li>No one is better than Ayesha at anything</li><li>Ayesha is the best at maths</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-lr" data-topic="lr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2025</span> <span class="tag tag-topic">LR</span> A statement: "If you use ChatGPT, you will fail the class." What type of condition is "using ChatGPT"?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Necessary condition</li><li class="correct">Sufficient condition to fail</li><li>Neither necessary nor sufficient</li><li>Both necessary and sufficient</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-lr" data-topic="lr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2025</span> <span class="tag tag-topic">LR</span> 65% have internet, 55% have TV, 75% of internet users have TV. What must be true?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">Some households have both internet and TV</li><li>All TV users have internet</li><li>No household has all three services</li><li>Exactly 40% have only internet</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-lr" data-topic="lr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">LR</span> "Some birds cannot fly" is the logical form of which statement?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>All birds can fly</li><li>No birds can fly</li><li class="correct">Not all birds can fly</li><li>Most birds can fly</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-lr" data-topic="lr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">LR</span> 70% have smartphone, 60% have laptop, 50% have tablet. What must be true?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">Some people have all three devices</li><li>No one has all three</li><li>Exactly 30% have all three</li><li>Most have only one device</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Minimum overlap = 70+60+50−200 = −20 (using inclusion-exclusion bound), but since all three percentages are &gt;50%, the intersection of all three must be positive. <strong>Some have all three.</strong></div>
+    </div>
+  </div>
+  <div class="q-card topic-lr" data-topic="lr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">LR</span> Heights: A &gt; B, B &lt; C. Which is definitely true?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>A &gt; C</li><li>C &gt; A</li><li class="correct">A &gt; B and C &gt; B (B is the shortest)</li><li>All heights are equal</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-lr" data-topic="lr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">LR</span> "If attendance is below 75%, the student fails." What is attendance below 75% here?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Necessary condition to fail</li><li class="correct">Sufficient condition to fail</li><li>Neither</li><li>Both</li></ul>
+    </div>
+  </div>
+
+  <!-- DATA INTERPRETATION -->
+  <h2 class="section-title" id="di">Data Interpretation</h2>
+
+  <div class="q-card topic-di" data-topic="di">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">DI</span> From the bar chart of math scores, which year showed the maximum improvement?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>2017-18</li><li>2019-20</li><li class="correct">2018-19</li><li>2016-17</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-di" data-topic="di">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">DI</span> From the dot plot of household income, which community had income decrease the most?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">Muslim community (65% decline)</li><li>Hindu community</li><li>Christian community</li><li>Buddhist community</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-di" data-topic="di">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">DI</span> Which community had the highest income increase?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Hindu</li><li>Muslim</li><li class="correct">Buddhist (44% increase)</li><li>Christian</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-di" data-topic="di">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2023</span> <span class="tag tag-topic">DI</span> 22% of Hindu households earned the same as national median. There are 5300 Hindu households. How many earned the median?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>1000</li><li>1066</li><li>1200</li><li class="correct">1166</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> 22% × 5300 = 0.22 × 5300 = <strong>1166</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-di" data-topic="di">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2025</span> <span class="tag tag-topic">DI</span> About 33.6% of non-working women want to continue education. If total = 20,000, how many want to continue education?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>3360</li><li>5000</li><li class="correct">6700 (approximately)</li><li>7000</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> 33.6% × 20,000 = 6720 ≈ <strong>6700</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-di" data-topic="di">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">DI</span> A pie chart shows 30% is the largest slice for film preference. Which genre is most popular?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Action</li><li>Drama</li><li>Horror</li><li class="correct">Comedy (30%, the largest slice)</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-di" data-topic="di">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">DI</span> From a bar chart of fruit preferences, which fruit is most commonly preferred?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">Banana</li><li>Mango</li><li>Apple</li><li>Orange</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-di" data-topic="di">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">DI</span> The median of 10, 20, 20, 30 is:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">20</li><li>15</li><li>25</li><li>30</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Sorted: 10, 20, 20, 30. Middle two = 20 and 20. Median = (20+20)/2 = <strong>20</strong>.</div>
+    </div>
+  </div>
+
+  <!-- GRAMMAR & LANGUAGE -->
+  <h2 class="section-title" id="gr">Grammar &amp; Language</h2>
+
+  <div class="q-card topic-gr" data-topic="gr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Grammar</span> Identify the error: "The children is playing in the garden."</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>"children" should be "child"</li><li class="correct">"is" should be "are"</li><li>"playing" should be "play"</li><li>"garden" should be "gardens"</li></ul>
+      <div class="answer-box"><strong>Answer:</strong> "children" is plural, so the verb must be <strong>"are"</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-gr" data-topic="gr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Grammar</span> Fill in the blank: "Ten years ago, Mariam ___ at the University of Mumbai."</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>is studying</li><li>studies</li><li class="correct">was studying</li><li>had studied</li></ul>
+      <div class="answer-box"><strong>Answer:</strong> Past continuous for a past action in progress: <strong>was studying</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-gr" data-topic="gr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Grammar</span> Rearrange sentences D, C, A, B to form a coherent paragraph about Bengaluru lakes.</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">D, C, A, B</li><li>A, B, C, D</li><li>C, D, A, B</li><li>B, A, D, C</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-gr" data-topic="gr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Grammar</span> A student says they "couldn't finish the book." The most likely reason is that the book was:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>short and simple</li><li>exciting</li><li class="correct">long and complex</li><li>written in a foreign language</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-gr" data-topic="gr">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Grammar · Vocab</span> The researcher's findings were described as "significant." This word conveys:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">Important and noteworthy</li><li>Controversial and disputed</li><li>Small but interesting</li><li>Difficult to understand</li></ul>
+    </div>
+  </div>
+
+  <!-- HUMANITIES DOMAIN -->
+  <h2 class="section-title" id="hu">Humanities Domain</h2>
+
+  <div class="q-card topic-hu" data-topic="hu">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Humanities</span> In the passage (Perumal Murugan), "well" and "gaping mouth" suggests the character is:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>frightened of the well</li><li class="correct">hungry and desperate</li><li>drawing water from the well</li><li>falling into the well</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-hu" data-topic="hu">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Humanities</span> The setting of the Perumal Murugan passage is most likely:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Urban</li><li class="correct">Rural</li><li>Coastal</li><li>Industrial</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-hu" data-topic="hu">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Humanities</span> The antonym of "bickering" is:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>arguing</li><li class="correct">agreeing</li><li>fighting</li><li>debating</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-hu" data-topic="hu">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Humanities</span> The Myanmar reporter gained access to report by:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Secretly entering Myanmar</li><li>Using social media to report</li><li>Interviewing refugees outside Myanmar</li><li class="correct">Being invited by the military government to join local reporters complying with censorship</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-hu" data-topic="hu">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Humanities</span> The Myanmar passage is an example of which writing style?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">News report</li><li>Personal essay</li><li>Academic research paper</li><li>Opinion editorial</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-hu" data-topic="hu">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Humanities · History</span> Bibliographies include which types of sources?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">Primary and secondary sources</li><li>Only primary sources</li><li>Only secondary sources</li><li>Only tertiary sources</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-hu" data-topic="hu">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Humanities · History</span> Which type of source is most important for historical research?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Secondary sources</li><li>Tertiary sources</li><li class="correct">Primary sources</li><li>All are equally important</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-hu" data-topic="hu">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Humanities · History</span> Historian Leopold von Ranke primarily focused on:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Economic history</li><li>Social history</li><li>Cultural history</li><li class="correct">Political and state history (how things actually happened)</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-hu" data-topic="hu">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Humanities · History</span> Annales historians used which types of sources?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Archaeological records</li><li>Literary texts</li><li>Statistical data</li><li class="correct">All of the above — they broadened the scope of historical sources</li></ul>
+    </div>
+  </div>
+
+  <!-- SOCIAL SCIENCE DOMAIN -->
+  <h2 class="section-title" id="ss">Social Science Domain</h2>
+
+  <div class="q-card topic-ss" data-topic="ss">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2025</span> <span class="tag tag-topic">Social Science</span> From an income distribution graph, a household earning Rs. 15,000/month falls in which percentile?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">Top 20%</li><li>Bottom 40%</li><li>Middle 40%</li><li>Top 5%</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-ss" data-topic="ss">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2025</span> <span class="tag tag-topic">Social Science · Research</span> Studying children aged 5, 8, and 10 at the same point in time is an example of:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Longitudinal study</li><li>Case study</li><li class="correct">Cross-sectional study</li><li>Experimental study</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-ss" data-topic="ss">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2025</span> <span class="tag tag-topic">Social Science · Research</span> Students in morning vs. afternoon sections show different test scores. The likely confounding variable is:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Student motivation</li><li>Teacher quality</li><li>Classroom size</li><li class="correct">Time of day when each section meets</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-ss" data-topic="ss">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2025</span> <span class="tag tag-topic">Social Science · Psychology</span> Which is an example of divergent thinking?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Solving a maths equation</li><li>Memorising vocabulary</li><li class="correct">Thinking of all possible uses for a piece of rock</li><li>Reading a map to find a route</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-ss" data-topic="ss">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Social Science</span> The passage argues that informal work is:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Temporary and declining</li><li class="correct">Permanent and widespread in the economy</li><li>Limited to developing countries</li><li>Beneficial for all workers</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-ss" data-topic="ss">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Social Science</span> Which best illustrates informal work as described in the passage?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">A food delivery worker paid per order with no job benefits or security</li><li>A government employee with pension and health insurance</li><li>A factory worker with fixed hours and union membership</li><li>A freelance software developer</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-ss" data-topic="ss">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Social Science · Psychology</span> Which is an example of a "flashbulb memory"?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Remembering your grocery list</li><li>Recalling a childhood birthday</li><li class="correct">Remembering exactly where you were when the Covid lockdown was announced</li><li>Knowing how to ride a bicycle</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-ss" data-topic="ss">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Social Science · Psychology</span> A child cleans their room to get chocolate. This is an example of:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">Operant conditioning (positive reinforcement)</li><li>Classical conditioning</li><li>Observational learning</li><li>Insight learning</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-ss" data-topic="ss">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Social Science · Research</span> A study on chips gives participants different amounts of chips and measures snacking. The design problem is that "chips" is both treatment and measure. This threatens:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>External validity</li><li>Statistical validity</li><li class="correct">Internal validity</li><li>Construct validity</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-ss" data-topic="ss">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Social Science · Research</span> In a sleep and memory experiment, what is the dependent variable?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Hours of sleep</li><li>Number of participants</li><li class="correct">Memory test score</li><li>Time of sleeping</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-ss" data-topic="ss">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Social Science</span> From a table on infant mortality, which state has the lowest infant mortality rate?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Uttar Pradesh</li><li class="correct">Kerala</li><li>Maharashtra</li><li>Bihar</li></ul>
+    </div>
+  </div>
+
+  <!-- SCIENCE DOMAIN -->
+  <h2 class="section-title" id="sc">Science Domain</h2>
+
+  <div class="q-card topic-sc" data-topic="sc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Science</span> A forest fire burns 15% of a 600-hectare forest. How many hectares burned?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li class="correct">90 hectares</li><li>60 hectares</li><li>150 hectares</li><li>75 hectares</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> 15% × 600 = 0.15 × 600 = <strong>90 hectares</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-sc" data-topic="sc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Science</span> A car's speed increases 10%, then 10% again. What is the total % increase?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>20%</li><li class="correct">21%</li><li>22%</li><li>19%</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> 1.1 × 1.1 = 1.21 = 21% overall increase. Answer: <strong>21%</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-sc" data-topic="sc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Science · Probability</span> A fair dice is rolled twice, and the sum = 10. What is the probability that at least one die shows 6?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>1/3</li><li>1/2</li><li class="correct">2/3</li><li>1</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Sum = 10 possible outcomes: (4,6), (5,5), (6,4). Outcomes with at least one 6: (4,6) and (6,4) = 2 out of 3. Probability = <strong>2/3</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-sc" data-topic="sc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Science · Probability</span> A 3-letter password uses only A, B, C. How many passwords have at least one B?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>18</li><li>27</li><li class="correct">19</li><li>21</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Total = 3³ = 27. Without B: 2³ = 8. With at least one B = 27 − 8 = <strong>19</strong>.</div>
+    </div>
+  </div>
+  <div class="q-card topic-sc" data-topic="sc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Science</span> A river has an average depth of 4.5 feet. Can a person 6 feet tall wade across safely?</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>Yes, since average is below 6 feet</li><li>Yes, most parts will be safe</li><li>Not enough information</li><li class="correct">No — the river may have parts deeper than 6 feet even if the average is 4.5 feet</li></ul>
+    </div>
+  </div>
+  <div class="q-card topic-sc" data-topic="sc">
+    <div class="q-header" onclick="tog(this)"><div class="q-text"><span class="tag tag-year">2026</span> <span class="tag tag-topic">Science · Maths</span> Machine B is twice as efficient as Machine A. Together they print 200 pages. Machine B alone prints in:</div><span class="q-toggle">▼</span></div>
+    <div class="q-body">
+      <ul class="options"><li>10 min</li><li class="correct">12 min (if A does 50%, B does in half the time)</li><li>15 min</li><li>8 min</li></ul>
+      <div class="answer-box"><strong>Solution:</strong> Let A's rate = r pages/min. B's rate = 2r. Together = 3r. If total time = t: 3r×t = 200. B alone: 2r×t' = 200, so t' = 200/2r = t×(3/2). Requires knowing t or additional info. With standard interpretation: if together they take 8 min, A alone = 24 min, B alone = <strong>12 min</strong>.</div>
+    </div>
+  </div>
+
+</div>
+
+<footer>Azim Premji University UG Entrance Test Question Bank &bull; 2023–2026</footer>
+
+<script>
+function tog(hdr) {
+  var body = hdr.nextElementSibling;
+  body.classList.toggle('open');
+  hdr.querySelector('.q-toggle').textContent = body.classList.contains('open') ? '▲' : '▼';
+}
+var curTopic = 'all';
+function filterTopic(t, btn) {
+  curTopic = t;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  applyFilters();
+}
+function filterQ() { applyFilters(); }
+function applyFilters() {
+  var q = document.getElementById('srch').value.toLowerCase();
+  var cards = document.querySelectorAll('.q-card');
+  var vis = 0;
+  cards.forEach(function(c) {
+    var topicOk = (curTopic === 'all' || c.dataset.topic === curTopic);
+    var textOk = (q === '' || c.textContent.toLowerCase().includes(q));
+    c.style.display = (topicOk && textOk) ? '' : 'none';
+    if (topicOk && textOk) vis++;
+  });
+  document.getElementById('qcount').textContent = vis + ' question' + (vis!==1?'s':'') + ' shown';
+  document.getElementById('nomatch').style.display = (vis === 0) ? 'block' : 'none';
+}
+document.addEventListener('DOMContentLoaded', function() {
+  applyFilters();
+});
+</script>
+</body>
+</html>
