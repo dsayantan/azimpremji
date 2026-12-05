@@ -350,3 +350,25 @@ footer {
   border-top: 1px solid var(--border);
   margin-top: 3rem;
 }
+
+/* Chart figures for DI sections */
+.chart-figure {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.chart-figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin: 0.5rem auto;
+}
+.chart-label {
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
